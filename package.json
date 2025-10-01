@@ -1,0 +1,16 @@
+{
+  "name": "cypress-2-task2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "open": "cypress open",
+    "cloud": "npx cypress run --record --key 3c88ae36-a138-41a1-bbae-fa9e51ffb2f6"
+  },
+  "author": "Dmitry Sergin",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^15.3.0"
+  }
+}
